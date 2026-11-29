@@ -5,6 +5,10 @@
         {
           "version": "0.1.0",
           "update_link": "https://frairmaxou.github.io/henlobebu-releases/xpi/henlobebu-0.1.0.xpi"
+        },
+        {
+          "version": "0.1.1",
+          "update_link": "https://frairmaxou.github.io/henlobebu-releases/xpi/henlobebu-0.1.1.xpi"
         }
       ]
     }
