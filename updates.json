@@ -1,7 +1,12 @@
 {
   "addons": {
     "henlobebu@prive": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://frairmaxou.github.io/henlobebu-releases/xpi/henlobebu-0.1.0.xpi"
+        }
+      ]
     }
   }
 }
