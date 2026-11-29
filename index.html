@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henlobebu</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.5 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; max-width: 34rem; margin: 3rem auto; padding: 0 1rem; text-align: center; background: #fff7f3; color: #4a3a35; }
+  @media (prefers-color-scheme: dark) { body { background: #2a2220; color: #f3e6e1; } }
+  a.btn { display: inline-block; margin: 1.2rem 0; padding: .8rem 1.6rem; border-radius: 999px; background: #f08aa0; color: #fff; text-decoration: none; font-weight: 700; }
+  ol { text-align: left; }
+  small { opacity: .7; }
+</style>
+</head>
+<body>
+<h1>Henlobebu 🐾</h1>
+<p>A tiny kawaii soundbox with Gilby, Bani, Mr Miyaw and Capt.Bara, for Firefox.</p>
+<a class="btn" href="xpi/henlobebu-latest.xpi">Install in Firefox</a>
+<ol>
+  <li>Open this page in <b>Firefox</b> and click the button.</li>
+  <li>If Firefox says it blocked the request, click <b>Continue to installation</b>.</li>
+  <li>Click <b>Add</b>. Updates install by themselves.</li>
+</ol>
+<p><small>Version <span id="v">…</span></small></p>
+<script>
+fetch('updates.json').then(r => r.json()).then(j => {
+  const u = j.addons['henlobebu@prive'].updates;
+  document.getElementById('v').textContent = u.length ? u[u.length - 1].version : 'none yet';
+});
+</script>
+</body>
+</html>
